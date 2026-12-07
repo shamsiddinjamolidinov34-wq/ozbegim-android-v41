@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    TalkBack (16.2) xizmat sozlamalariga moslangan. Eng muhimi: flagServiceHandlesDoubleTap YO'Q. Ikki marta bosishni Android
+    tizimi bajaradi (fokusdagi elementni bosadi, bo'lmasa uning markaziga teginadi): TalkBack ham shunday qiladi. v40 gacha
+    shu bayroq standart emas, tajribaviy rejimda yoqilar edi va ishonchsiz bo'lib chiqdi. interactiveUiTimeout: tugmali
+    Snackbar/Toast kamida 10 soniya turadi (TalkBack ham shuncha). flagRequestShortcutWarningDialogSpokenFeedback: tizimning
+    tezkor yoqish ogohlantirish oynasi ovoz bilan o'qiladi.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeAllMask"
+    android:accessibilityFeedbackType="feedbackSpoken"
+    android:accessibilityFlags="flagDefault|flagReportViewIds|flagRequestTouchExplorationMode|flagRequestFilterKeyEvents|flagRetrieveInteractiveWindows|flagEnableAccessibilityVolume|flagRequestMultiFingerGestures|flagRequestShortcutWarningDialogSpokenFeedback"
+    android:canRequestFilterKeyEvents="true"
+    android:canPerformGestures="true"
+    android:canRequestTouchExplorationMode="true"
+    android:canTakeScreenshot="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/service_description"
+    android:interactiveUiTimeout="10000"
+    android:isAccessibilityTool="true"
+    android:notificationTimeout="0"
+    android:settingsActivity="uz.ekranoquvchi.mvp.ui.MainActivity" />
